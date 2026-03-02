@@ -1,0 +1,42 @@
+body {
+    background: url("../static/bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.overlay {
+    min-height: 100vh;
+    background: rgba(0,0,0,0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.crypto-card {
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.5);
+}
+
+.title {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+textarea {
+    resize: none;
+}
+
+.btn-custom {
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+body {
+    font-family: 'Share Tech Mono', monospace;
+}
